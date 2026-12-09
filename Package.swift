@@ -8,7 +8,7 @@ let package = Package(
         .library(name: "OctopusAdapter", targets: ["OctopusAdapterSupport"])
     ],
     dependencies: [
-        .package(url: "https://github.com/songgangqiang0619/WindMillSDK-RC-spm.git", exact: "5.12.1"),
+        .package(url: "https://github.com/songgangqiang0619/WindMillSDK-RC-spm.git", exact: "5.12.2"),
         .package(url: "https://gitee.com/zy_octopus/octopus_ios_sdk.git", exact: "26.11.19")
     ],
     targets: [
