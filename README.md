@@ -1,4 +1,4 @@
-# WindMillOctopusAdapter-RC-spm
+# WindMillOctopusAdapter-RC
 
 RC tag `5.12.3` · Product `OctopusAdapter`.
 
